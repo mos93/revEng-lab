@@ -1,0 +1,30 @@
+# Binaries & Archives
+*.exe
+*.dll
+*.sys
+*.bin
+*.elf
+*.so
+*.apk
+*.zip
+*.7z
+*.rar
+*.tar
+*.gz
+
+# Analysis Tool Databases & VM Snapshots
+*.gpr
+*.rep/
+*.idb
+*.i64
+*.dd64
+*.dd32
+*.pcap
+*.pcapng
+*.vmdk
+*.vmem
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
